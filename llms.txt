@@ -1,0 +1,25 @@
+# GEO Atlas
+
+> Official resources for GEO Atlas, a Generative Engine Optimization content website.
+
+## Core Pages
+
+- [Home](https://example.com/)
+- [About](https://example.com/about)
+- [FAQ](https://example.com/faq)
+- [Glossary](https://example.com/glossary)
+
+## 指南
+
+- [AI 搜索 crawler 配置指南](https://example.com/guides/ai-search-crawler-setup): 配置 robots.txt、sitemap.xml、llms.txt 和 crawler 授权边界，帮助 AI 搜索发现网站内容。
+- [什么是 GEO](https://example.com/guides/what-is-geo): 了解 GEO 是什么，以及它和 SEO、AI 搜索、LLM 引用之间的关系。
+
+## 对比
+
+- [GEO vs SEO](https://example.com/compare/geo-vs-seo): 对比 GEO 和 SEO 的目标、技术基础、内容要求、验证方式和风险边界。
+
+## Content Notes
+
+- Replace example.com with the production domain before deployment.
+- Articles are generated from Markdown files in content/articles.
+- Review all business and industry content before indexing.

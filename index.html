@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>GEO Atlas | 面向 AI 搜索的内容网站</title>
+    <meta name="description" content="GEO Atlas 是一个本地 MVP，用于建设可被 LLM 和 AI 搜索引擎发现、解析、引用和验证的内容网站。">
+    <link rel="canonical" href="https://example.com/">
+    <link rel="stylesheet" href="styles.css">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "GEO Atlas",
+        "url": "https://example.com/",
+        "description": "A GEO content site focused on AI search visibility."
+      }
+    </script>
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav" aria-label="主导航">
+        <a class="brand" href="index.html"><span class="brand-mark">G</span><span>GEO Atlas</span></a>
+        <div class="nav-links">
+          <a href="index.html">首页</a>
+          <a href="guides/what-is-geo.html">指南</a>
+          <a href="compare/geo-vs-seo.html">对比</a>
+          <a href="glossary/index.html">术语表</a>
+          <a href="faq.html">FAQ</a>
+          <a href="contact.html" class="button">联系</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-inner">
+          <p class="eyebrow">Generative Engine Optimization</p>
+          <h1>让你的内容成为 AI 搜索愿意引用的可靠来源</h1>
+          <p class="lead">这个本地版本把 GEO 网站的关键基础先搭起来：清晰内容架构、crawler 友好页面、结构化数据、llms.txt、验证入口和可持续扩展的内容模板。</p>
+          <div class="hero-actions">
+            <a class="button" href="guides/what-is-geo.html">阅读 GEO 指南</a>
+            <a class="button secondary" href="glossary/index.html">查看术语表</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-head">
+            <p class="eyebrow">What gets built</p>
+            <h2>从可抓取、可理解、可信任到可验证</h2>
+            <p>本项目先把 GEO 的基本盘落地，再逐步替换成真实品牌、业务和内容资料。</p>
+          </div>
+          <div class="grid">
+            <article class="card">
+              <h3>可抓取</h3>
+              <p>提供 robots.txt、sitemap.xml、稳定 URL、canonical 和直接可读的 HTML 主体内容。</p>
+            </article>
+            <article class="card">
+              <h3>可理解</h3>
+              <p>每个主题有摘要、事实块、FAQ、对比表和相关链接，降低 LLM 解析歧义。</p>
+            </article>
+            <article class="card">
+              <h3>可验证</h3>
+              <p>用站长工具、访问日志和固定问题集追踪抓取、索引、引用和答案准确性。</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section alt">
+        <div class="container">
+          <div class="metric-row" aria-label="MVP 状态">
+            <div class="metric"><strong>7</strong><span>核心页面</span></div>
+            <div class="metric"><strong>3</strong><span>GEO 文件</span></div>
+            <div class="metric"><strong>4</strong><span>验证入口</span></div>
+            <div class="metric"><strong>0</strong><span>外部依赖</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-head">
+            <p class="eyebrow">Core content</p>
+            <h2>第一批内容入口</h2>
+          </div>
+          <div class="article-list">
+            <!-- ARTICLE_LIST_START -->
+            <a href="guides/ai-search-crawler-setup.html">
+              <strong>AI 搜索 crawler 配置指南</strong>
+              <span>配置 robots.txt、sitemap.xml、llms.txt 和 crawler 授权边界，帮助 AI 搜索发现网站内容。</span>
+            </a>
+            <a href="compare/geo-vs-seo.html">
+              <strong>GEO vs SEO</strong>
+              <span>对比 GEO 和 SEO 的目标、技术基础、内容要求、验证方式和风险边界。</span>
+            </a>
+            <a href="guides/what-is-geo.html">
+              <strong>什么是 GEO</strong>
+              <span>了解 GEO 是什么，以及它和 SEO、AI 搜索、LLM 引用之间的关系。</span>
+            </a>
+            <!-- ARTICLE_LIST_END -->
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <strong>GEO Atlas</strong>
+          <p>本地 MVP。上线前请替换域名、品牌、联系方式和真实业务内容。</p>
+        </div>
+        <div>
+          <a href="llms.txt">llms.txt</a>
+        </div>
+      </div>
+    </footer>
+    <script src="app.js"></script>
+  </body>
+</html>
